@@ -1,0 +1,9 @@
+
+for backend
+conda activate face_recognition
+python app.py
+
+for frontend
+npm start
+
+
